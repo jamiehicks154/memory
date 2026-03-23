@@ -144,12 +144,3 @@ Run checks:
 bun run check
 ```
 
-## Open source checklist
-
-Before publishing, you may also want to:
-
-- create a GitHub repository,
-- add screenshots or a demo GIF,
-- add a release workflow,
-- publish versioned tags,
-- document any future prompt/plugin integration you add on top of the tool.
